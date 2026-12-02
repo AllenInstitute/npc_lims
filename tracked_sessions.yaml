@@ -92,16 +92,16 @@ ephys:
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_662892_20230824:
         day: 4
         session_kwargs:
-            surface_recording_probe_letters_to_skip: BDE
+            surface_recording_probe_letters_to_skip: BCDEF # bank didn't switch: surface rec repeats the tip bank (BDE per ephys tracking sheet; C, F 3000 um insertions with matching surface units)
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_668755_20230828:
         day: 1
         session_kwargs:
-            surface_recording_probe_letters_to_skip: BCDE
+            surface_recording_probe_letters_to_skip: BCDEF # bank didn't switch: surface rec repeats the tip bank (BCDE per ephys tracking sheet; F 3500 um insertion with matching surface units)
             probe_letters_to_skip: AE # not inserted
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_668755_20230829:
         day: 2
         session_kwargs:
-            surface_recording_probe_letters_to_skip: BCDE
+            surface_recording_probe_letters_to_skip: BCDEF # bank didn't switch: surface rec repeats the tip bank (BCDE per ephys tracking sheet; F 3500 um insertion with matching surface units)
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_668755_20230830:
         day: 3
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_668755_20230831:
@@ -272,6 +272,8 @@ ephys:
         notes: LFP data was not recorded on probeB
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_699847_20240416:
         day: 2
+        session_kwargs:
+            surface_recording_probe_letters_to_skip: ABCDEF # "surface channel recording did not switch banks" (ephys tracking sheet); B, D, F surface units match the tip bank
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_699847_20240417:
         day: 3
         session_kwargs:
