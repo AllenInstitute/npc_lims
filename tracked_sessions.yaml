@@ -1518,8 +1518,9 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_847958_20260413:
         ephys_day: 1
+        notes: "EXCLUDED for now: split recording (acq PC restart at 1:20). Only the 2nd, smaller part (DRpilot_847958_20260413(1), ~1400 s, sync 5633-7035 s) was uploaded; the largest recording (DRpilot_847958_20260413/DRpilot_847958_20260413, 693 GB, ~4800 s) captures most of the task (task 2156-5800 s) but is not on S3"
         issues:
-          - https://github.com/AllenInstitute/npc_lims/issues/5
+          - https://github.com/AllenInstitute/npc_lims/issues/5 # exclude completely until the largest recording is uploaded + sorted (concat)
         session_kwargs:
             is_split_recording: True
             is_deep_insertion: True
