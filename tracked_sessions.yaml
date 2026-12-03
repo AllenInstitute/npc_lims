@@ -361,9 +361,6 @@ ephys:
             is_production: False
             probe_letters_to_skip: B # not inserted
             concatenate_recordings: [recording1, recording2]
-            excluded_stim_file_names: [RFMapping_712141_20240611_115045] # has mismatch with sync
-            # AND same num frames as other RFMapping stim in session, which causes problem getting
-            # frametimes
         issues:
             - https://github.com/AllenInstitute/npc_sessions/issues/5
             - https://github.com/AllenInstitute/npc_sessions/issues/113
