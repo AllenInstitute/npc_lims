@@ -262,9 +262,6 @@ ephys:
         day: 3
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_703880_20240418:
         day: 4
-        session_kwargs:
-            suppress_errors: True # old var name for back compat - remove after 2024-09-01
-            ignore_stim_errors: True # stim_data[1:4] have number of frames mismatch in sync
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_699847_20240415:
         day: 1
         session_kwargs:
@@ -308,9 +305,6 @@ ephys:
             probe_letters_to_skip: C # recording artifact
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_708016_20240430:
         day: 2
-        session_kwargs:
-            suppress_errors: True # old var name for back compat - remove after 2024-09-01
-            ignore_stim_errors: True # RFMapping stim has number of frames mismatch in sync
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_708016_20240501:
         day: 3
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_708016_20240502:
@@ -367,8 +361,6 @@ ephys:
             is_production: False
             probe_letters_to_skip: B # not inserted
             concatenate_recordings: [recording1, recording2]
-            suppress_errors: True # old var name for back compat - remove after 2024-09-01
-            ignore_stim_errors: True # RFMapping stim has number of frames mismatch in sync
             excluded_stim_file_names: [RFMapping_712141_20240611_115045] # has mismatch with sync
             # AND same num frames as other RFMapping stim in session, which causes problem getting
             # frametimes
@@ -1409,8 +1401,7 @@ ephys:
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_850215_20260323:
         ephys_day: 4
         session_kwargs:
-            is_task: False # task was stage 1 only (vis-only, no aud/context blocks): 'ran mouse on stage 1 by accident' (Ephys Experiment Tracking: by_session_prod)
-            is_production: False # see is_task
+            is_production: False # task was stage 1 only (vis-only, no aud/context blocks): 'ran mouse on stage 1 by accident' (Ephys Experiment Tracking: by_session_prod). Trials/performance are valid (1 vis block) so are kept
             is_context_naive: True
             is_deep_insertion: True
             surface_recording_probe_letters_to_skip: DEF
