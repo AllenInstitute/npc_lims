@@ -224,7 +224,7 @@ ephys:
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_702131_20240227:
         day: 2
         issues:
-            - https://github.com/AllenInstitute/npc_sessions/issues/83 # seizure
+            - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
             - https://github.com/AllenInstitute/npc_lims/issues/5
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_702136_20240304:
         day: 1
