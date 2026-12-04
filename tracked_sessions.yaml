@@ -213,6 +213,8 @@ ephys:
             is_production: True # context-naive (one-off), production-quality data
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_676909_20231213:
         day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             is_context_naive: True
             is_production: True # context-naive (one-off), production-quality data
@@ -289,6 +291,8 @@ ephys:
         day: 4
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240422:
         day: 1
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240423:
         day: 2
         issues:
@@ -396,6 +400,8 @@ ephys:
             probe_letters_to_skip: F # not inserted
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_714748_20240625:
         day: 2
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_714748_20240626:
         day: 3
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_714748_20240627:
@@ -948,6 +954,8 @@ ephys:
             is_context_naive: true
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_796848_20250714:
         ephys_day: 1
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         notes: "No Open Ephys NIDAQ recording, so sound stim alignment cannot be QCed"
         session_kwargs:
             probe_letters_to_skip: B
@@ -1221,6 +1229,8 @@ ephys:
             is_context_naive: true
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_822061_20260112:
         ephys_day: 1
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_822061_20260113:
         ephys_day: 2
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_822061_20260114:
