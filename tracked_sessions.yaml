@@ -123,6 +123,8 @@ ephys:
             probe_letters_to_skip: DE # not inserted
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_674562_20231002:
         day: 1
+        session_kwargs:
+            probe_letters_to_skip: B # excluded (user decision); tracking sheet: B inserted to 1000 um only
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_674562_20231003:
         day: 2
         session_kwargs:
