@@ -289,10 +289,14 @@ ephys:
         day: 1
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240423:
         day: 2
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: BE # B not recorded, E empty 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240424:
         day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: BE # B empty, E < 10 s recording
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240425:
@@ -498,6 +502,8 @@ ephys:
     # 713655
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_713655_20240805:
         day: 1
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: F # not inserted
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_713655_20240806:
@@ -753,6 +759,8 @@ ephys:
         ephys_day: 5
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_741148_20241018:
         ephys_day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_741148_20241017:
         ephys_day: 3
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_741148_20241016:
@@ -781,6 +789,8 @@ ephys:
         ephys_day: 2
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_750329_20241127:
         ephys_day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_751595_20241120:
         ephys_day: 1
         session_kwargs:
@@ -805,6 +815,8 @@ ephys:
           concatenate_recordings: [recording1, recording2]   
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_761583_20241217:
         ephys_day: 2
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             invalid_times:
               - start_time: 5501.0
@@ -831,10 +843,16 @@ ephys:
         ephys_day: 1
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_746439_20250128:
         ephys_day: 2
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_746439_20250129:
         ephys_day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_746439_20250130:
         ephys_day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_759434_20250203:
         ephys_day: 1
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_746439_20250131:
@@ -1016,6 +1034,8 @@ ephys:
             is_context_naive: true
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_807082_20251002:
         ephys_day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: A
             is_production: true
@@ -1286,6 +1306,8 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_836729_20260218:
         ephys_day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: C
             surface_recording_probe_letters_to_skip: BDEF
@@ -1332,6 +1354,8 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_835598_20260225:
         ephys_day: 3
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             invalid_times:
               - start_time: 6451.6
@@ -1341,11 +1365,15 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_835598_20260226:
         ephys_day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
     
   
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_835598_20260227:
         ephys_day: 5
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             surface_recording_probe_letters_to_skip: D   
   
@@ -1461,6 +1489,8 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_840160_20260501:
         ephys_day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             is_deep_insertion: True
             probe_letters_to_skip: C
@@ -1470,6 +1500,8 @@ ephys:
 
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_840160_20260504:
         ephys_day: 5
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             is_deep_insertion: True
             probe_letters_to_skip: C
