@@ -307,6 +307,8 @@ ephys:
             probe_letters_to_skip: BE # B empty, E < 10 s recording
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240425:
         day: 4
+        issues:
+          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
         session_kwargs:
             probe_letters_to_skip: BE # both empty
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_708016_20240429:
