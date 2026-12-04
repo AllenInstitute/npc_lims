@@ -211,10 +211,10 @@ date,session_id,raw_asset_id,surface_channels_asset_id,is_uploaded,is_prod,is_im
 2025-01-29,ecephys_746439_2025-01-29_13-50-15,7ccc430f-f730-4a92-b547-60fbbc697c30,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
 2025-01-28,ecephys_746439_2025-01-28_13-35-22,e1f1f837-30f8-4f66-8cfb-59d0a614ea6c,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
 2025-01-27,ecephys_746439_2025-01-27_14-22-49,64055636-8c44-4c0c-945e-c2a854061ee5,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
-2024-11-14,ecephys_744740_2024-11-14_12-13-47,67ebb832-2e2a-43fe-b133-92b5121adb00,,true,true,true,true,,false,true,true,true,true,true,true,true,false,,
-2024-11-13,ecephys_744740_2024-11-13_11-40-22,bc0ca0d3-c04d-45b2-8abb-265b59b22aae,6b3d0d18-461c-45e6-b315-60921c0d43d4,true,true,true,true,true,false,true,true,true,true,true,true,true,false,,
-2024-11-12,ecephys_744740_2024-11-12_12-35-16,b239f773-541e-4456-8227-279e59d880ab,,true,true,true,true,,false,true,true,true,true,true,true,true,false,,
-2024-11-11,ecephys_744740_2024-11-11_13-10-38,a94798a8-1ac3-40a8-9188-cbd58237e065,,true,true,true,true,,false,true,true,true,true,true,true,true,false,,
+2024-11-14,ecephys_744740_2024-11-14_12-13-47,67ebb832-2e2a-43fe-b133-92b5121adb00,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
+2024-11-13,ecephys_744740_2024-11-13_11-40-22,bc0ca0d3-c04d-45b2-8abb-265b59b22aae,6b3d0d18-461c-45e6-b315-60921c0d43d4,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true
+2024-11-12,ecephys_744740_2024-11-12_12-35-16,b239f773-541e-4456-8227-279e59d880ab,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
+2024-11-11,ecephys_744740_2024-11-11_13-10-38,a94798a8-1ac3-40a8-9188-cbd58237e065,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
 2025-01-16,ecephys_744279_2025-01-16_14-01-37,06ca58d9-84fd-40da-8e38-a68f8e75a70a,ab52856c-f600-4f41-a7a1-230fb76fdba2,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true
 2025-01-15,ecephys_744279_2025-01-15_13-46-00,7797e33d-46a0-403d-837c-1e46f0bcc401,296511c1-2efe-41d7-8919-82fb05f1970f,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true
 2025-01-14,ecephys_744279_2025-01-14_13-29-01,aa2770f4-32da-4444-a260-14a5cee6de29,c87619de-677f-471e-8c2e-877c38de7ec5,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true
