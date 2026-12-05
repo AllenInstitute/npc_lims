@@ -292,8 +292,8 @@ ephys:
         day: 4
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240422:
         day: 1
-        issues:
-          - https://github.com/AllenInstitute/npc_lims/issues/32 # animal state
+        session_kwargs:
+            probe_letters_to_skip: B # failed seizure QC
     - //allen/programs/mindscope/workgroups/dynamicrouting/PilotEphys/Task 2 pilot/DRpilot_706401_20240423:
         day: 2
         issues:
