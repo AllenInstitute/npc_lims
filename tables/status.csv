@@ -375,9 +375,9 @@ date,session_id,raw_asset_id,surface_channels_asset_id,is_uploaded,is_prod,is_im
 2023-10-04,ecephys_674562_2023-10-04_16-11-29,efee5fe3-9dd1-4002-8228-8d5ca4fd3b4c,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,false
 2023-10-03,ecephys_674562_2023-10-03_15-09-37,5aaebd5a-1207-4c0d-b27b-d704e70532f3,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,false
 2023-10-02,ecephys_674562_2023-10-02_14-53-25,78640d1e-042d-473f-850d-f4f9c4a82af5,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,false
-2023-08-03,ecephys_670248_2023-08-03_12-04-15,77de2fa1-794a-48f5-a016-5f61fa6e5597,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
-2023-08-02,ecephys_670248_2023-08-02_11-30-53,66a19632-b874-4435-837e-caa038574737,,true,true,true,true,,false,true,true,true,true,true,true,true,false,,
-2023-08-01,ecephys_670248_2023-08-01_11-27-17,9ab84264-f274-4fed-be2f-34da326f29f3,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
+2023-08-03,ecephys_670248_2023-08-03_12-04-15,77de2fa1-794a-48f5-a016-5f61fa6e5597,,true,false,true,true,,true,true,true,true,true,true,true,true,true,true,true
+2023-08-02,ecephys_670248_2023-08-02_11-30-53,66a19632-b874-4435-837e-caa038574737,,true,false,true,true,,false,true,true,true,true,true,true,true,false,,
+2023-08-01,ecephys_670248_2023-08-01_11-27-17,9ab84264-f274-4fed-be2f-34da326f29f3,,true,false,true,true,,true,true,true,true,true,true,true,true,true,true,true
 2023-07-20,ecephys_670181_2023-07-20_14-34-42,d25830be-10d1-4fe4-9128-37e7898d40d9,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
 2023-07-18,ecephys_670181_2023-07-18_12-45-30,f9b034d0-5d4f-4ccb-bd7e-cce719c64fb0,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,false
 2023-07-27,ecephys_670180_2023-07-27_11-19-31,749d550c-3d78-4cd7-9f7a-047ab1442422,,true,true,true,true,,true,true,true,true,true,true,true,true,true,true,true
